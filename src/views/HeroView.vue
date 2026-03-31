@@ -29,11 +29,7 @@
         <div class="row">
           <div class="col-lg-6 offset-lg-3">
             <div class="title">About Us</div>
-            <img
-              class="beanslogo"
-              src="@/assets/logo/Beans_logo_dark.svg"
-              alt="Beans logo"
-            />
+            <img class="beanslogo" src="@/assets/logo/Beans_logo_dark.svg" alt="Beans logo"/>
             <div class="about__text">
               Extremity sweetness difficult behaviour he of. On disposal of as
               landlord horrible. Afraid at highly months do things on at.
@@ -59,9 +55,9 @@
         <div class="row">
           <div class="col-lg-10 offset-lg-1">
             <div class="best__wrapper">
-              <best-card-item />
-              <best-card-item />
-              <best-card-item />
+              <product-card />
+              <product-card />
+              <product-card />
             </div>
           </div>
         </div>
@@ -73,9 +69,9 @@
 <script>
 
 import NavBarComponent from '@/components/NavBarComponent.vue';
-import BestCardItem from '@/components/BestCardItem.vue';
+import ProductCard from '@/components/ProductCard.vue';
 
 export default {
-  components: { NavBarComponent, BestCardItem }
+  components: { NavBarComponent, ProductCard }
 }
 </script>
